@@ -1,0 +1,122 @@
+import { CourseCard } from "@/components/course-card"
+
+const courses = [
+  {
+    title: "Complete Web Development Bootcamp 2024",
+    mentor: "Sarah Johnson",
+    thumbnail: "/course-web-dev.jpg",
+    rating: 4.9,
+    students: 12500,
+    duration: "42 hours",
+    price: "Free",
+    priceType: "free" as const,
+    level: "Beginner",
+    category: "Web Development",
+  },
+  {
+    title: "Advanced React & Next.js Masterclass",
+    mentor: "Michael Chen",
+    thumbnail: "/course-react.jpg",
+    rating: 4.8,
+    students: 8900,
+    duration: "28 hours",
+    price: 500,
+    priceType: "points" as const,
+    level: "Advanced",
+    category: "Web Development",
+  },
+  {
+    title: "UI/UX Design Fundamentals",
+    mentor: "Emily Rodriguez",
+    thumbnail: "/course-design.jpg",
+    rating: 4.9,
+    students: 15200,
+    duration: "18 hours",
+    price: 300,
+    priceType: "points" as const,
+    level: "Beginner",
+    category: "Design",
+  },
+  {
+    title: "Digital Marketing Strategy 2024",
+    mentor: "David Kim",
+    thumbnail: "/course-marketing.jpg",
+    rating: 4.7,
+    students: 9800,
+    duration: "24 hours",
+    price: "Included",
+    priceType: "subscription" as const,
+    level: "Intermediate",
+    category: "Marketing",
+  },
+  {
+    title: "Python for Data Science",
+    mentor: "Lisa Thompson",
+    thumbnail: "/course-python.jpg",
+    rating: 4.8,
+    students: 11400,
+    duration: "35 hours",
+    price: 49,
+    priceType: "premium" as const,
+    level: "Intermediate",
+    category: "Data Science",
+  },
+  {
+    title: "Photography Masterclass: Beginner to Pro",
+    mentor: "James Wilson",
+    thumbnail: "/course-photography.jpg",
+    rating: 4.9,
+    students: 7600,
+    duration: "22 hours",
+    price: 400,
+    priceType: "points" as const,
+    level: "All Levels",
+    category: "Photography",
+  },
+  {
+    title: "Business Strategy & Leadership",
+    mentor: "Amanda Foster",
+    thumbnail: "/course-business.jpg",
+    rating: 4.6,
+    students: 6200,
+    duration: "16 hours",
+    price: "Included",
+    priceType: "subscription" as const,
+    level: "Advanced",
+    category: "Business",
+  },
+  {
+    title: "Graphic Design with Figma",
+    mentor: "Carlos Martinez",
+    thumbnail: "/course-figma.jpg",
+    rating: 4.8,
+    students: 10100,
+    duration: "20 hours",
+    price: "Free",
+    priceType: "free" as const,
+    level: "Beginner",
+    category: "Design",
+  },
+  {
+    title: "Machine Learning A-Z",
+    mentor: "Dr. Priya Sharma",
+    thumbnail: "/course-ml.jpg",
+    rating: 4.9,
+    students: 13800,
+    duration: "45 hours",
+    price: 79,
+    priceType: "premium" as const,
+    level: "Advanced",
+    category: "Data Science",
+  },
+]
+
+export function CoursesGrid() {
+  return (
+    <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {courses.map((course, index) => (
+        <CourseCard key={index} {...course} />
+      ))}
+    </div>
+  )
+}
